@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DreamTeam Sovereign · Investor Pitch Deck</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #0A1A2F;
+            font-family: 'Lato', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px;
+        }
+        
+        .deck-container {
+            max-width: 297mm;
+            width: 100%;
+            margin: 0 auto;
+        }
+        
+        .slide {
+            background: white;
+            width: 297mm;
+            min-height: 210mm;
+            margin: 20px auto;
+            padding: 25mm 20mm;
+            position: relative;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+            border: 1px solid #D4AF37;
+            page-break-after: always;
+        }
+        
+        .slide.cover {
+            background: linear-gradient(135deg, #0A1A2F, #000814);
+            color: white;
+        }
+        
+        h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; }
+        
+        .cover-title {
+            font-size: 60px;
+            font-weight: 900;
+            color: #D4AF37;
+            text-align: center;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 6px;
+        }
+        
+        .slide-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #D4AF37;
+            padding-bottom: 10px;
+        }
+        
+        .slide-header h2 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #0A1A2F;
+        }
+        
+        .slide-number {
+            color: #D4AF37;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+        
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+        
+        .card {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 20px;
+            border-left: 4px solid #D4AF37;
+        }
+        
+        .stat-large {
+            font-size: 48px;
+            font-weight: 800;
+            color: #0A1A2F;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .stat-label {
+            font-size: 12px;
+            color: #666;
+            text-transform: uppercase;
+        }
+        
+        .image-placeholder {
+            background: #e9ecef;
+            border: 2px dashed #D4AF37;
+            border-radius: 15px;
+            min-height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            overflow: hidden;
+            margin: 15px 0;
+        }
+        
+        .image-placeholder img { width: 100%; height: 100%; object-fit: cover; }
+        
+        .table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        .table th {
+            background: #0A1A2F;
+            color: #D4AF37;
+            padding: 12px;
+            text-align: left;
+            font-size: 12px;
+        }
+        
+        .table td {
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+            font-size: 11px;
+        }
+        
+        .bullet-list {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .bullet-list li {
+            padding-left: 20px;
+            margin-bottom: 10px;
+            position: relative;
+            font-size: 11pt;
+        }
+        
+        .bullet-list li::before {
+            content: "•";
+            color: #D4AF37;
+            font-size: 20px;
+            position: absolute;
+            left: 0;
+            top: -4px;
+        }
+        
+        .footer-note {
+            position: absolute;
+            bottom: 15mm;
+            left: 20mm;
+            right: 20mm;
+            color: #888;
+            font-size: 8px;
+            text-align: center;
+        }
+        
+        @media print {
+            body { background: white; }
+            .slide { box-shadow: none; }
+        }
+    </style>
+</head>
+<body>
+    <div class="deck-container">
+        <!-- SLIDE 1: COVER -->
+        <div class="slide cover">
+            <div style="display: flex; flex-direction: column; justify-content: center; height: 100%;">
+                <div class="image-placeholder" style="width: 150px; height: 150px; margin: 0 auto 30px; border-radius: 50%;" onclick="uploadImage(this)">DT</div>
+                <h1 class="cover-title">DREAMTEAM SOVEREIGN</h1>
+                <p style="text-align: center; color: #C0C0C0; font-size: 24px; letter-spacing: 2px;">Integrated Agri-Industrial Platform</p>
+                <p style="text-align: center; color: #D4AF37; margin-top: 40px;">Investor Pitch Deck · March 2026</p>
+                <div class="footer-note">CONFIDENTIAL</div>
+            </div>
+        </div>
+        
+        <!-- SLIDE 2: THE PROBLEM -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>The Problem</h2>
+                <span class="slide-number">2/20</span>
+            </div>
+            <div class="grid-2" style="margin-top: 40px;">
+                <div>
+                    <h3 style="color: #D4AF37;">Agricultural Fragmentation</h3>
+                    <ul class="bullet-list">
+                        <li>78% of smallholders lack formal credit access</li>
+                        <li>Average yield: 600kg/acre vs 1,000kg potential</li>
+                        <li>Brokers capture 30-40% of farm-gate value</li>
+                        <li>$220M annual loss in target regions</li>
+                    </ul>
+                    <div class="image-placeholder" onclick="uploadImage(this)">Yield Gap Chart</div>
+                </div>
+                <div>
+                    <h3 style="color: #D4AF37;">Logistics Inefficiency</h3>
+                    <ul class="bullet-list">
+                        <li>40% post-harvest loss in supply chain</li>
+                        <li>No real-time tracking for 85% of fleet</li>
+                        <li>Cross-border delays: 3-5 days average</li>
+                        <li>Cold chain breaches in 15% of perishables</li>
+                    </ul>
+                    <div class="image-placeholder" onclick="uploadImage(this)">Loss Analysis</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- SLIDE 3: THE SOLUTION -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>The Solution</h2>
+                <span class="slide-number">3/20</span>
+            </div>
+            <h3 style="color: #0A1A2F;">Integrated Digital Ecosystem</h3>
+            <div class="grid-3" style="margin-top: 30px;">
+                <div class="card">
+                    <div style="font-size: 40px; margin-bottom: 10px;">🌾</div>
+                    <h4>DreamTeQ 360</h4>
+                    <p style="font-size: 10px;">Farmer digital IDs, GPS mapping, dual wallets, AgriShop, guaranteed offtake</p>
+                </div>
+                <div class="card">
+                    <div style="font-size: 40px; margin-bottom: 10px;">🚚</div>
+                    <h4>Altovex Global</h4>
+                    <p style="font-size: 10px;">Real-time GPS tracking, route optimization, cold chain monitoring, driver app</p>
+                </div>
+                <div class="card">
+                    <div style="font-size: 40px; margin-bottom: 10px;">⚡</div>
+                    <h4>SinoAfriq EV</h4>
+                    <p style="font-size: 10px;">EV fleet, carbon credits, charging network, OCPP integration</p>
+                </div>
+                <div class="card">
+                    <div style="font-size: 40px; margin-bottom: 10px;">🅿️</div>
+                    <h4>Smart Park Ltd</h4>
+                    <p style="font-size: 10px;">47 smart parks, real-time availability, QR entry, multi-currency</p>
+                </div>
+                <div class="card">
+                    <div style="font-size: 40px; margin-bottom: 10px;">🌳</div>
+                    <h4>Urban Edge</h4>
+                    <p style="font-size: 10px;">Sustainable landscaping, agronomy, water management, training</p>
+                </div>
+                <div class="card">
+                    <div style="font-size: 40px; margin-bottom: 10px;">🎨</div>
+                    <h4>Digital Den</h4>
+                    <p style="font-size: 10px;">Creative tech, brandkits, SMM automation, content generation</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- SLIDE 4: MARKET OPPORTUNITY -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>Market Opportunity</h2>
+                <span class="slide-number">4/20</span>
+            </div>
+            <div class="grid-2">
+                <div>
+                    <h3 style="color: #D4AF37;">East Africa at a Glance</h3>
+                    <div class="stat-large">300M+</div>
+                    <div class="stat-label">Population</div>
+                    <div class="stat-large" style="margin-top: 20px;">5.5%</div>
+                    <div class="stat-label">GDP Growth</div>
+                    <div class="stat-large" style="margin-top: 20px;">$14.2B</div>
+                    <div class="stat-label">Agricultural Output</div>
+                </div>
+                <div>
+                    <h3 style="color: #D4AF37;">Target Sectors</h3>
+                    <div class="card" style="margin-bottom: 15px;">
+                        <strong>Agriculture:</strong> $8.5B market, 12M farmers
+                    </div>
+                    <div class="card" style="margin-bottom: 15px;">
+                        <strong>Logistics:</strong> $3.2B market, 40% inefficiency
+                    </div>
+                    <div class="card" style="margin-bottom: 15px;">
+                        <strong>EV Mobility:</strong> $1.8B market, 300% growth
+                    </div>
+                    <div class="card">
+                        <strong>Smart Parking:</strong> $0.7B market, 47 parks
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- SLIDE 5: COMPETITIVE ADVANTAGE -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>Competitive Advantage</h2>
+                <span class="slide-number">5/20</span>
+            </div>
+            <div class="grid-2">
+                <div>
+                    <h3 style="color: #D4AF37;">Our Edge</h3>
+                    <ul class="bullet-list">
+                        <li><strong>Integrated Ecosystem:</strong> 6 companies, 1 platform</li>
+                        <li><strong>Data Network Effects:</strong> Cross-subsidiary intelligence</li>
+                        <li><strong>Strategic Partnerships:</strong> Bidco, Equity Bank, SGS</li>
+                        <li><strong>Proprietary Technology:</strong> Titanium ERP, Amanda AI</li>
+                        <li><strong>First-Mover Advantage:</strong> 15,200 farmers locked in</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 style="color: #D4AF37;">Competitor Comparison</h3>
+                    <table class="table">
+                        <tr><th></th><th>Us</th><th>Competitors</th></tr>
+                        <tr><td>Integrated Platform</td><td>✅</td><td>❌</td></tr>
+                        <tr><td>Real-time Tracking</td><td>✅</td><td>⚠️</td></tr>
+                        <tr><td>Carbon Credits</td><td>✅</td><td>❌</td></tr>
+                        <tr><td>Multi-currency</td><td>✅</td><td>❌</td></tr>
+                        <tr><td>AI Agents</td><td>✅</td><td>❌</td></tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+        
+        <!-- SLIDE 6: BUSINESS MODEL -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>Business Model</h2>
+                <span class="slide-number">6/20</span>
+            </div>
+            <div class="grid-3">
+                <div class="card">
+                    <div style="font-size: 30px;">💰</div>
+                    <h4>SaaS Subscriptions</h4>
+                    <p>$25/month · Farmer OS</p>
+                </div>
+                <div class="card">
+                    <div style="font-size: 30px;">📦</div>
+                    <h4>Transaction Fees</h4>
+                    <p>2-5% on marketplace</p>
+                </div>
+                <div class="card">
+                    <div style="font-size: 30px;">📊</div>
+                    <h4>Data-as-a-Service</h4>
+                    <p>API access for partners</p>
+                </div>
+                <div class="card">
+                    <div style="font-size: 30px;">🚛</div>
+                    <h4>Logistics Services</h4>
+                    <p>$0.45/km · 8.4M km/year</p>
+                </div>
+                <div class="card">
+                    <div style="font-size: 30px;">🌱</div>
+                    <h4>Carbon Credits</h4>
+                    <p>$12.50/credit · 42K credits</p>
+                </div>
+                <div class="card">
+                    <div style="font-size: 30px;">🎨</div>
+                    <h4>Creative Services</h4>
+                    <p>$5K/project · 200 projects</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- SLIDE 7: TRACTION -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>Traction</h2>
+                <span class="slide-number">7/20</span>
+            </div>
+            <div class="grid-4">
+                <div class="card" style="text-align: center;">
+                    <div class="stat-large">15,200</div>
+                    <div>Farmers</div>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div class="stat-large">874</div>
+                    <div>Vehicles</div>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div class="stat-large">47</div>
+                    <div>Parks</div>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div class="stat-large">328</div>
+                    <div>EVs</div>
+                </div>
+            </div>
+            <div class="grid-2" style="margin-top: 30px;">
+                <div class="card">
+                    <h4>Key Milestones</h4>
+                    <ul class="bullet-list">
+                        <li>2023: Pilot with 1,000 farmers in Nyanza</li>
+                        <li>2024: Launched Altovex logistics platform</li>
+                        <li>2024: SinoAfriq EV fleet operational</li>
+                        <li>2025: 47 smart parks online</li>
+                        <li>2026: 15,200 farmers, $14.2M revenue</li>
+                    </ul>
+                </div>
+                <div class="image-placeholder" onclick="uploadImage(this)">Growth Chart</div>
+            </div>
+        </div>
+        
+        <!-- SLIDE 8: FINANCIAL PROJECTIONS -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>Financial Projections</h2>
+                <span class="slide-number">8/20</span>
+            </div>
+            <table class="table">
+                <tr><th>Metric</th><th>Year 1</th><th>Year 2</th><th>Year 3</th><th>Year 4</th><th>Year 5</th></tr>
+                <tr><td>Revenue ($M)</td><td>14.2</td><td>19.6</td><td>27.1</td><td>37.5</td><td>51.7</td></tr>
+                <tr><td>Gross Profit ($M)</td><td>6.2</td><td>8.5</td><td>11.8</td><td>16.3</td><td>22.5</td></tr>
+                <tr><td>EBITDA ($M)</td><td>2.5</td><td>3.6</td><td>5.3</td><td>7.6</td><td>11.0</td></tr>
+                <tr><td>Net Profit ($M)</td><td>1.7</td><td>2.5</td><td>3.7</td><td>5.3</td><td>7.7</td></tr>
+                <tr><td>Net Margin</td><td>12.2%</td><td>12.9%</td><td>13.6%</td><td>14.3%</td><td>14.9%</td></tr>
+            </table>
+        </div>
+        
+        <!-- SLIDE 9: TEAM -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>Team</h2>
+                <span class="slide-number">9/20</span>
+            </div>
+            <div class="grid-2">
+                <div style="display: flex; gap: 20px; align-items: center;">
+                    <div class="image-placeholder" style="width: 80px; height: 80px; border-radius: 50%;" onclick="uploadImage(this)">SA</div>
+                    <div>
+                        <h3>Sande Allan</h3>
+                        <p>CTO · 15 years agri-tech experience</p>
+                        <p>Former: GIZ, Equity Bank, Bidco</p>
+                    </div>
+                </div>
+                <div style="display: flex; gap: 20px; align-items: center;">
+                    <div class="image-placeholder" style="width: 80px; height: 80px; border-radius: 50%;" onclick="uploadImage(this)">PM</div>
+                    <div>
+                        <h3>Peter Mwangi</h3>
+                        <p>CEO · 20 years finance & operations</p>
+                        <p>Former: KPMG, Safaricom</p>
+                    </div>
+                </div>
+                <div style="display: flex; gap: 20px; align-items: center;">
+                    <div class="image-placeholder" style="width: 80px; height: 80px; border-radius: 50%;" onclick="uploadImage(this)">JO</div>
+                    <div>
+                        <h3>Jane Okoth</h3>
+                        <p>Head of Agriculture · 12 years agronomy</p>
+                        <p>PhD Soil Science, GIZ-certified</p>
+                    </div>
+                </div>
+                <div style="display: flex; gap: 20px; align-items: center;">
+                    <div class="image-placeholder" style="width: 80px; height: 80px; border-radius: 50%;" onclick="uploadImage(this)">DK</div>
+                    <div>
+                        <h3>David Kimani</h3>
+                        <p>Head of Logistics · 15 years transport</p>
+                        <p>Former: DHL, Kuehne+Nagel</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- SLIDE 10: PARTNERSHIPS -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>Strategic Partners</h2>
+                <span class="slide-number">10/20</span>
+            </div>
+            <div class="grid-3">
+                <div class="card" style="text-align: center;">
+                    <div class="image-placeholder" style="width: 100px; height: 60px; margin: 0 auto;" onclick="uploadImage(this)">BIDCO</div>
+                    <h4>Bidco Africa</h4>
+                    <p>Off-take agreement, 7,000 tons soybean</p>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div class="image-placeholder" style="width: 100px; height: 60px; margin: 0 auto;" onclick="uploadImage(this)">EQUITY</div>
+                    <h4>Equity Bank</h4>
+                    <p>Escrow services, input financing</p>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div class="image-placeholder" style="width: 100px; height: 60px; margin: 0 auto;" onclick="uploadImage(this)">SGS</div>
+                    <h4>SGS</h4>
+                    <p>Quality certification, inspection</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- SLIDE 11: USE OF FUNDS -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>Use of Funds</h2>
+                <span class="slide-number">11/20</span>
+            </div>
+            <div class="grid-2">
+                <div>
+                    <h3 style="color: #D4AF37;">$5M Allocation</h3>
+                    <ul class="bullet-list">
+                        <li><strong>40% Technology Development:</strong> $2M</li>
+                        <li><strong>30% Sales & Marketing:</strong> $1.5M</li>
+                        <li><strong>20% Working Capital:</strong> $1M</li>
+                        <li><strong>10% Strategic Acquisitions:</strong> $0.5M</li>
+                    </ul>
+                </div>
+                <div class="image-placeholder" style="height: 200px;" onclick="uploadImage(this)">Pie Chart</div>
+            </div>
+        </div>
+        
+        <!-- SLIDE 12: ROI PROJECTIONS -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>ROI Projections</h2>
+                <span class="slide-number">12/20</span>
+            </div>
+            <div class="grid-3">
+                <div class="card" style="text-align: center;">
+                    <div class="stat-large">$5M</div>
+                    <div>Investment</div>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div class="stat-large">$25M</div>
+                    <div>Post-money Valuation</div>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div class="stat-large">5.4x</div>
+                    <div>Money Multiple (Year 5)</div>
+                </div>
+            </div>
+            <table class="table">
+                <tr><th>Year</th><th>Investor Value</th><th>ROI</th></tr>
+                <tr><td>Year 1</td><td>$7.5M</td><td>50%</td></tr>
+                <tr><td>Year 3</td><td>$15.5M</td><td>210%</td></tr>
+                <tr><td>Year 5</td><td>$27M</td><td>440%</td></tr>
+            </table>
+        </div>
+        
+        <!-- SLIDE 13: FUNDER-SPECIFIC: RABO FOUNDATION -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>Rabo Foundation · Inclusive Agribusiness</h2>
+                <span class="slide-number">13/20</span>
+            </div>
+            <div class="card">
+                <h3 style="color: #0A1A2F;">Alignment with Rabo Foundation</h3>
+                <ul class="bullet-list">
+                    <li>✅ Inclusive agribusiness: 15,200 smallholders</li>
+                    <li>✅ Climate-smart agriculture: Carbon credits, NDVI monitoring</li>
+                    <li>✅ Financial inclusion: Dual wallets, credit scoring</li>
+                    <li>✅ Post-harvest loss reduction: <2% target</li>
+                </ul>
+            </div>
+            <div class="grid-2" style="margin-top: 20px;">
+                <div>
+                    <h4>Request: $2.5M</h4>
+                    <p>40% farmer onboarding, 30% IoT sensors, 30% training</p>
+                </div>
+                <div>
+                    <h4>Impact Metrics</h4>
+                    <p>15,200 farmers · 30% income increase · 150kg/ha N sequestration</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- SLIDE 14: FUNDER-SPECIFIC: MASTERCARD FOUNDATION -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>Mastercard Foundation · Youth Employment</h2>
+                <span class="slide-number">14/20</span>
+            </div>
+            <div class="card">
+                <h3>Alignment with Mastercard Foundation</h3>
+                <ul class="bullet-list">
+                    <li>✅ Youth employment: 2,500 young drivers, agents</li>
+                    <li>✅ Financial inclusion: Digital wallets, M-PESA integration</li>
+                    <li>✅ Skills training: LMS, certification programs</li>
+                </ul>
+            </div>
+            <div class="grid-2" style="margin-top: 20px;">
+                <div><h4>Request: $3.0M</h4><p>40% youth recruitment, 30% training, 30% tech</p></div>
+                <div><h4>Impact</h4><p>2,500 jobs · 85% retention · 40% women</p></div>
+            </div>
+        </div>
+        
+        <!-- SLIDE 15: FUNDER-SPECIFIC: AGRA -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>AGRA · Agricultural Productivity</h2>
+                <span class="slide-number">15/20</span>
+            </div>
+            <div class="card">
+                <h3>Alignment with AGRA</h3>
+                <ul class="bullet-list">
+                    <li>✅ Productivity increase: 400% yield improvement</li>
+                    <li>✅ Market access: Bidco off-take, price transparency</li>
+                    <li>✅ Input financing: Dual wallets, credit scoring</li>
+                </ul>
+            </div>
+            <div class="grid-2"><div><h4>Request: $2.8M</h4><p>50% inputs, 30% extension, 20% tech</p></div><div><h4>Impact</h4><p>3.5T/ha yield · $4.50/day income</p></div></div>
+        </div>
+        
+        <!-- SLIDE 16: FUNDER-SPECIFIC: IFAD -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>IFAD · Rural Poverty Reduction</h2>
+                <span class="slide-number">16/20</span>
+            </div>
+            <div class="card">
+                <h3>Alignment with IFAD</h3>
+                <ul class="bullet-list">
+                    <li>✅ Rural poverty: 1,000 households transformed</li>
+                    <li>✅ Women empowerment: 40% women-led hubs</li>
+                    <li>✅ Climate resilience: Weather insurance</li>
+                </ul>
+            </div>
+            <div class="grid-2"><div><h4>Request: $3.2M</h4><p>35% water, 35% infrastructure, 30% training</p></div><div><h4>Impact</h4><p>1,000 families · $1.20→$4.50/day</p></div></div>
+        </div>
+        
+        <!-- SLIDE 17: FUNDER-SPECIFIC: GATES FOUNDATION -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>Gates Foundation · Nutrition</h2>
+                <span class="slide-number">17/20</span>
+            </div>
+            <div class="card">
+                <h3>Alignment with Gates Foundation</h3>
+                <ul class="bullet-list">
+                    <li>✅ Nutrition security: 1,000 kitchen gardens</li>
+                    <li>✅ Biofortification: Soybean, orange maize</li>
+                    <li>✅ Maternal health: Nutrition tracking</li>
+                </ul>
+            </div>
+            <div class="grid-2"><div><h4>Request: $4.0M</h4><p>50% gardens, 25% training, 25% M&E</p></div><div><h4>Impact</h4><p>1,000 gardens · 65% diet diversity</p></div></div>
+        </div>
+        
+        <!-- SLIDE 18: FUNDER-SPECIFIC: AfDB -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>AfDB · Infrastructure</h2>
+                <span class="slide-number">18/20</span>
+            </div>
+            <div class="card">
+                <h3>Alignment with AfDB</h3>
+                <ul class="bullet-list">
+                    <li>✅ Infrastructure: 20 collection hubs, 47 charging stations</li>
+                    <li>✅ Cross-border trade: 8-hour transit corridor</li>
+                    <li>✅ Green growth: EV fleet, carbon credits</li>
+                </ul>
+            </div>
+            <div class="grid-2"><div><h4>Request: $5.0M</h4><p>60% infrastructure, 20% EV, 20% warehousing</p></div><div><h4>Impact</h4><p>47 parks · 874 vehicles · 328 EVs</p></div></div>
+        </div>
+        
+        <!-- SLIDE 19: RISK MITIGATION -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>Risk Mitigation</h2>
+                <span class="slide-number">19/20</span>
+            </div>
+            <div class="grid-2">
+                <div class="card">
+                    <h4>Climate Risk</h4>
+                    <p>Index-based weather insurance integrated into all loans</p>
+                </div>
+                <div class="card">
+                    <h4>Side-Selling</h4>
+                    <p>Equity Bank escrow with auto-recovery, GPS tracking</p>
+                </div>
+                <div class="card">
+                    <h4>Political Risk</h4>
+                    <p>Diversified across 5 countries, local partnerships</p>
+                </div>
+                <div class="card">
+                    <h4>Technology Risk</h4>
+                    <p>Offline-capable PWA, redundant cloud infrastructure</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- SLIDE 20: CALL TO ACTION -->
+        <div class="slide cover" style="background: linear-gradient(135deg, #0A1A2F, #1a2a3a);">
+            <div style="display: flex; flex-direction: column; justify-content: center; align-items: center; height: 100%;">
+                <h1 style="color: #D4AF37; font-size: 48px; margin-bottom: 30px;">Join Us</h1>
+                <p style="color: white; font-size: 24px; text-align: center; max-width: 600px;">Transform East African agriculture, logistics, and urban infrastructure</p>
+                <div style="margin: 40px 0; display: flex; gap: 20px;">
+                    <div class="signature-area" style="width: 200px; background: rgba(255,255,255,0.1);" onclick="initSignature(this)">CTO Signature</div>
+                    <div class="stamp-area" onclick="uploadStamp(this)">INVEST</div>
+                </div>
+                <p style="color: #D4AF37;">Sande Allan · CTO · sande@dreamteamconsult.net</p>
+                <p style="color: #888;">+254 718 554 383</p>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        function uploadImage(element) {
+            const input = document.createElement('input');
+            input.type = 'file';
+            input.accept = 'image/*';
+            input.onchange = function(e) {
+                const file = e.target.files[0];
+                const reader = new FileReader();
+                reader.onload = function(ev) {
+                    element.innerHTML = `<img src="${ev.target.result}" style="width:100%;height:100%;object-fit:contain;">`;
+                };
+                reader.readAsDataURL(file);
+            };
+            input.click();
+        }
+        
+        function uploadStamp(element) { uploadImage(element); }
+        
+        function initSignature(element) {
+            const canvas = document.createElement('canvas');
+            canvas.width = element.offsetWidth;
+            canvas.height = element.offsetHeight;
+            element.innerHTML = '';
+            element.appendChild(canvas);
+            
+            const ctx = canvas.getContext('2d');
+            ctx.strokeStyle = '#D4AF37';
+            ctx.lineWidth = 2;
+            
+            let drawing = false;
+            canvas.addEventListener('mousedown', () => drawing = true);
+            canvas.addEventListener('mouseup', () => drawing = false);
+            canvas.addEventListener('mousemove', (e) => {
+                if (!drawing) return;
+                const rect = canvas.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                ctx.lineTo(x, y);
+                ctx.stroke();
+                ctx.beginPath();
+                ctx.moveTo(x, y);
+            });
+        }
+    </script>
+</body>
+</html>

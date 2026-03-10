@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DreamTeam Sovereign · Project Proposal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #0A1A2F;
+            font-family: 'Lato', sans-serif;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .document-container {
+            max-width: 210mm;
+            width: 100%;
+        }
+        
+        .page {
+            background: white;
+            width: 210mm;
+            min-height: 297mm;
+            margin: 20px auto;
+            padding: 25mm 20mm;
+            position: relative;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+            border: 1px solid #D4AF37;
+            page-break-after: always;
+        }
+        
+        .cover-page {
+            background: linear-gradient(135deg, #0A1A2F, #000814);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; }
+        
+        .cover-title {
+            font-size: 48px;
+            font-weight: 900;
+            color: #D4AF37;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+        }
+        
+        .section-header {
+            border-bottom: 2px solid #D4AF37;
+            padding-bottom: 10px;
+            margin: 30px 0 20px;
+        }
+        
+        .section-header h2 {
+            font-size: 24px;
+            font-weight: 700;
+            color: #0A1A2F;
+        }
+        
+        .page-number {
+            position: absolute;
+            bottom: 15mm;
+            right: 20mm;
+            color: #888;
+            font-size: 10px;
+        }
+        
+        p {
+            font-size: 11pt;
+            line-height: 1.7;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        .table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        .table th {
+            background: #0A1A2F;
+            color: #D4AF37;
+            padding: 10px;
+            text-align: left;
+        }
+        
+        .table td {
+            padding: 8px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .image-placeholder {
+            background: #f0f0f0;
+            border: 2px dashed #D4AF37;
+            min-height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 20px 0;
+            cursor: pointer;
+        }
+        
+        .signature-area {
+            border: 2px dashed #D4AF37;
+            min-height: 80px;
+            margin: 20px 0;
+            cursor: pointer;
+        }
+        
+        @media print {
+            body { background: white; }
+            .page { box-shadow: none; }
+        }
+    </style>
+</head>
+<body>
+    <div class="document-container">
+        <!-- COVER -->
+        <div class="page cover-page">
+            <h1 class="cover-title">DREAMTEAM SOVEREIGN</h1>
+            <h2 style="color: #C0C0C0; font-size: 24px; margin-bottom: 40px;">30-Page Project Proposal</h2>
+            <p style="color: #ccc; max-width: 600px; text-align: center;">Integrated Agri-Industrial Transformation Platform for East Africa</p>
+            <p style="margin-top: 60px;">March 2026</p>
+        </div>
+        
+        <!-- PAGE 1: EXECUTIVE SUMMARY -->
+        <div class="page">
+            <div class="section-header"><h2>1.0 Executive Summary</h2></div>
+            <p>DreamTeam Consulting presents the Sovereign Platform – an integrated ecosystem of six technology companies addressing East Africa's most critical challenges in agriculture, logistics, mobility, and urban infrastructure. The platform connects 15,200 farmers, 874 vehicles, 328 EVs, and 47 smart parks through a unified digital infrastructure powered by Titanium ERP and Amanda AI.</p>
+            <p>With consolidated Year 1 revenue of $14.2M and projected 38% CAGR over 5 years, we seek $5M in growth capital to accelerate customer acquisition, expand technology infrastructure, and scale operations across East Africa. Strategic partnerships with Bidco Africa, Equity Bank, and SGS provide market access, financial services, and quality assurance.</p>
+            <div class="table">
+                <table style="width:100%">
+                    <tr><th>Metric</th><th>Value</th></tr>
+                    <tr><td>Total Farmers</td><td>15,200</td></tr>
+                    <tr><td>Vehicles in Fleet</td><td>874</td></tr>
+                    <tr><td>EV Fleet</td><td>328</td></tr>
+                    <tr><td>Smart Parks</td><td>47</td></tr>
+                    <tr><td>Year 1 Revenue</td><td>$14.2M</td></tr>
+                    <tr><td>5-Year CAGR</td><td>38%</td></tr>
+                </table>
+            </div>
+            <div class="signature-area" onclick="initSignature(this)"></div>
+            <div class="page-number">1</div>
+        </div>
+        
+        <!-- PAGE 2: COMPANY OVERVIEW -->
+        <div class="page">
+            <div class="section-header"><h2>2.0 Company Overview</h2></div>
+            <p>DreamTeam Consulting was founded in 2023 with a vision to transform East African agriculture and infrastructure through integrated technology solutions. Led by CTO Sande Allan (15 years agri-tech experience), the company has assembled a team of 42 professionals across agronomy, logistics, software development, and finance.</p>
+            <p>The Sovereign Platform represents our flagship initiative, unifying six subsidiaries under a single digital infrastructure:</p>
+            <ul style="margin-left:20px; margin-bottom:20px;">
+                <li><strong>DreamTeQ 360:</strong> Agricultural technology platform serving 15,200 farmers with IoT sensors, satellite analytics, and direct market access</li>
+                <li><strong>Altovex Global:</strong> Intelligent logistics network with 874 vehicles, real-time tracking, and cold chain monitoring</li>
+                <li><strong>SinoAfriq EV:</strong> Electric vehicle fleet and carbon credit platform with 328 EVs and 147 charging stations</li>
+                <li><strong>Smart Park Ltd:</strong> Urban parking platform managing 47 parks across East Africa with 480,000 annual bookings</li>
+                <li><strong>Urban Edge:</strong> Sustainable landscaping and agronomy services with 40+ annual projects</li>
+                <li><strong>Digital Den:</strong> Creative technology studio delivering 200+ digital projects annually</li>
+            </ul>
+            <div class="page-number">2</div>
+        </div>
+        
+        <!-- Additional pages would continue with detailed sections on each subsidiary, technology, market analysis, etc. -->
+        
+        <!-- PAGE 30: SIGNATURES -->
+        <div class="page">
+            <div class="section-header"><h2>30.0 Signatures & Approval</h2></div>
+            <p>This project proposal has been prepared by DreamTeam Consulting and reviewed by the executive team. We request your favorable consideration of our funding request.</p>
+            
+            <div style="margin-top: 40px;">
+                <h4>Submitted By:</h4>
+                <div class="signature-area" style="height: 80px;" onclick="initSignature(this)">Sande Allan · CTO</div>
+                <p>Sande Allan<br>Chief Technology Officer<br>DreamTeam Consulting</p>
+            </div>
+            
+            <div style="margin-top: 40px;">
+                <h4>Approved By:</h4>
+                <div class="signature-area" style="height: 80px;" onclick="initSignature(this)">Board Chair</div>
+            </div>
+            
+            <div class="page-number">30</div>
+        </div>
+    </div>
+    
+    <script>
+        function initSignature(element) {
+            const canvas = document.createElement('canvas');
+            canvas.width = element.offsetWidth;
+            canvas.height = element.offsetHeight;
+            element.innerHTML = '';
+            element.appendChild(canvas);
+            
+            const ctx = canvas.getContext('2d');
+            ctx.strokeStyle = '#D4AF37';
+            ctx.lineWidth = 2;
+            
+            let drawing = false;
+            canvas.addEventListener('mousedown', () => drawing = true);
+            canvas.addEventListener('mouseup', () => drawing = false);
+            canvas.addEventListener('mousemove', (e) => {
+                if (!drawing) return;
+                const rect = canvas.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                ctx.lineTo(x, y);
+                ctx.stroke();
+                ctx.beginPath();
+                ctx.moveTo(x, y);
+            });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!-- Add to each Resource Centre folder index.html -->
+<script src="/enterprise-agents.js"></script>
+<script>
+    // Connect to enterprise agents
+    window.addEventListener('load', function() {
+        if (window.tenderScanner) {
+            window.tenderScanner.onMatch = function(match) {
+                // Update the page with new matches
+                location.reload();
+            };
+        }
+        
+        // Set up CTO alerts
+        if (window.ctoAlerts) {
+            window.ctoAlerts.push({
+                source: 'Resource Centre',
+                message: 'New opportunities detected',
+                timestamp: new Date().toISOString()
+            });
+        }
+    });
+</script>

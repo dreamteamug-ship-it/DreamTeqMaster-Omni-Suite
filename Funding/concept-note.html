@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DreamTeam Sovereign · Concept Note</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #0A1A2F;
+            font-family: 'Lato', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px;
+        }
+        
+        .document-container {
+            max-width: 210mm;
+            width: 100%;
+            margin: 0 auto;
+        }
+        
+        .page {
+            background: white;
+            width: 210mm;
+            min-height: 297mm;
+            margin: 20px auto;
+            padding: 25mm 20mm;
+            position: relative;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+            border: 1px solid #D4AF37;
+            page-break-after: always;
+        }
+        
+        .cover-page {
+            background: linear-gradient(135deg, #0A1A2F, #000814);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        
+        h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; }
+        
+        .cover-title {
+            font-size: 48px;
+            font-weight: 900;
+            color: #D4AF37;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            text-shadow: 0 0 30px rgba(212,175,55,0.3);
+        }
+        
+        .cover-subtitle {
+            font-size: 24px;
+            font-weight: 400;
+            color: #C0C0C0;
+            margin-bottom: 40px;
+            letter-spacing: 2px;
+        }
+        
+        .logo-placeholder {
+            width: 120px;
+            height: 120px;
+            border: 3px solid #D4AF37;
+            border-radius: 50%;
+            margin: 30px auto;
+            cursor: pointer;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255,255,255,0.1);
+        }
+        
+        .logo-placeholder img { width: 100%; height: 100%; object-fit: cover; }
+        
+        .partner-logos {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+        
+        .partner-logo {
+            width: 80px;
+            height: 80px;
+            border: 2px solid rgba(212,175,55,0.3);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            overflow: hidden;
+            background: rgba(255,255,255,0.05);
+        }
+        
+        .partner-logo img { width: 100%; height: 100%; object-fit: contain; padding: 10px; }
+        
+        .page-header {
+            border-bottom: 2px solid #D4AF37;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .page-header h2 {
+            font-size: 24px;
+            font-weight: 700;
+            color: #0A1A2F;
+            border: none;
+            margin: 0;
+        }
+        
+        .page-number {
+            color: #888;
+            font-size: 10px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        h3 {
+            font-size: 18px;
+            font-weight: 600;
+            color: #D4AF37;
+            margin: 20px 0 10px;
+        }
+        
+        p {
+            font-family: 'Lato', sans-serif;
+            font-size: 11pt;
+            line-height: 1.7;
+            text-align: justify;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .highlight-box {
+            background: #f8f5e8;
+            border-left: 4px solid #D4AF37;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .stat-card {
+            background: #f5f5f5;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+        }
+        
+        .stat-value {
+            font-size: 24px;
+            font-weight: 800;
+            color: #0A1A2F;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .stat-label {
+            font-size: 10px;
+            color: #666;
+            text-transform: uppercase;
+        }
+        
+        .table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        .table th {
+            background: #0A1A2F;
+            color: #D4AF37;
+            padding: 10px;
+            text-align: left;
+            font-size: 11px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .table td {
+            padding: 8px;
+            border-bottom: 1px solid #ddd;
+            font-size: 10px;
+        }
+        
+        .signature-area {
+            border: 2px dashed #D4AF37;
+            min-height: 80px;
+            background: #fff9f0;
+            margin: 20px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            border-radius: 8px;
+        }
+        
+        .stamp-area {
+            width: 100px;
+            height: 80px;
+            border: 2px dashed #D4AF37;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        
+        @media print {
+            body { background: white; padding: 0; }
+            .page { box-shadow: none; margin: 0; border: none; }
+        }
+    </style>
+</head>
+<body>
+    <div class="document-container">
+        <!-- COVER PAGE -->
+        <div class="page cover-page">
+            <div class="logo-placeholder" onclick="uploadImage(this)">DT</div>
+            <h1 class="cover-title">DREAMTEAM SOVEREIGN</h1>
+            <h2 class="cover-subtitle">Integrated Agri-Industrial Transformation Platform</h2>
+            
+            <div class="partner-logos">
+                <div class="partner-logo" onclick="uploadImage(this)">RABO</div>
+                <div class="partner-logo" onclick="uploadImage(this)">EQUITY</div>
+                <div class="partner-logo" onclick="uploadImage(this)">BIDCO</div>
+                <div class="partner-logo" onclick="uploadImage(this)">SGS</div>
+                <div class="partner-logo" onclick="uploadImage(this)">KEBS</div>
+            </div>
+            
+            <p style="color: #ccc; max-width: 600px; margin: 40px auto; font-size: 12px;">
+                A $14.2M revenue platform connecting 15,200 farmers, 874 vehicles, 328 EVs, and 47 smart parks across East Africa
+            </p>
+            
+            <div style="margin-top: 60px; display: flex; gap: 40px; justify-content: center;">
+                <div class="stamp-area" onclick="uploadStamp(this)">CTO STAMP</div>
+                <div class="signature-area" style="width: 200px;" onclick="initSignature(this)">Sande Allan · CTO</div>
+            </div>
+            
+            <p style="position: absolute; bottom: 20mm; left: 0; right: 0; color: #888; font-size: 8px;">
+                CONFIDENTIAL · MARCH 2026 · FOR INVESTOR USE ONLY
+            </p>
+        </div>
+        
+        <!-- PAGE 1: Executive Summary -->
+        <div class="page">
+            <div class="page-header">
+                <h2>Executive Summary</h2>
+                <span class="page-number">1/2</span>
+            </div>
+            
+            <h3>The Opportunity</h3>
+            <p>East Africa stands at a critical inflection point. With a population exceeding 300 million and GDP growth averaging 5.5% annually, the region faces unprecedented demand for food security, efficient logistics, sustainable mobility, and modern urban infrastructure. Yet critical sectors remain fragmented, under-digitized, and inaccessible to the majority of the population.</p>
+            
+            <div class="stats-grid">
+                <div class="stat-card"><span class="stat-value">15,200</span><span class="stat-label">Farmers</span></div>
+                <div class="stat-card"><span class="stat-value">874</span><span class="stat-label">Vehicles</span></div>
+                <div class="stat-card"><span class="stat-value">47</span><span class="stat-label">Parks</span></div>
+                <div class="stat-card"><span class="stat-value">328</span><span class="stat-label">EVs</span></div>
+                <div class="stat-card"><span class="stat-value">$14.2M</span><span class="stat-label">Revenue Y1</span></div>
+                <div class="stat-card"><span class="stat-value">42%</span><span class="stat-label">5Y CAGR</span></div>
+            </div>
+            
+            <h3>The Sovereign Platform Solution</h3>
+            <p>DreamTeam Consulting has architected an integrated ecosystem of six technology companies addressing the region's most pressing challenges through a unified digital infrastructure:</p>
+            
+            <table class="table">
+                <tr><th>Company</th><th>Sector</th><th>Y1 Revenue</th><th>Key Metric</th></tr>
+                <tr><td>DreamTeQ 360</td><td>Agriculture</td><td>$4.25M</td><td>15,200 farmers</td></tr>
+                <tr><td>Altovex Global</td><td>Logistics</td><td>$3.80M</td><td>874 vehicles</td></tr>
+                <tr><td>SinoAfriq EV</td><td>EV Mobility</td><td>$2.95M</td><td>328 EVs</td></tr>
+                <tr><td>Smart Park Ltd</td><td>Urban Parking</td><td>$1.20M</td><td>47 parks</td></tr>
+                <tr><td>Urban Edge</td><td>Landscaping</td><td>$1.00M</td><td>40 projects</td></tr>
+                <tr><td>Digital Den</td><td>Creative Tech</td><td>$1.00M</td><td>200 projects</td></tr>
+            </table>
+            
+            <div class="highlight-box">
+                <strong style="color: #0A1A2F;">Investment Thesis:</strong> $5M growth capital to accelerate customer acquisition, expand technology infrastructure, and scale operations across East Africa. Projected 5.4x money multiple by Year 5, IRR 42.3%.
+            </div>
+            
+            <div style="margin-top: 30px; display: flex; justify-content: space-between;">
+                <div class="signature-area" style="width: 150px;" onclick="initSignature(this)">Author</div>
+                <div class="stamp-area" onclick="uploadStamp(this)">DRAFT</div>
+            </div>
+        </div>
+        
+        <!-- PAGE 2: Financial Highlights & Investment Case -->
+        <div class="page">
+            <div class="page-header">
+                <h2>Financial Highlights & Investment Case</h2>
+                <span class="page-number">2/2</span>
+            </div>
+            
+            <h3>Consolidated 5-Year Projections</h3>
+            <table class="table">
+                <tr><th>Metric</th><th>Year 1</th><th>Year 2</th><th>Year 3</th><th>Year 4</th><th>Year 5</th></tr>
+                <tr><td>Revenue ($M)</td><td>14.2</td><td>19.6</td><td>27.1</td><td>37.5</td><td>51.7</td></tr>
+                <tr><td>Gross Profit ($M)</td><td>6.2</td><td>8.5</td><td>11.8</td><td>16.3</td><td>22.5</td></tr>
+                <tr><td>EBITDA ($M)</td><td>2.5</td><td>3.6</td><td>5.3</td><td>7.6</td><td>11.0</td></tr>
+                <tr><td>Net Profit ($M)</td><td>1.7</td><td>2.5</td><td>3.7</td><td>5.3</td><td>7.7</td></tr>
+                <tr><td>Net Margin</td><td>12.2%</td><td>12.9%</td><td>13.6%</td><td>14.3%</td><td>14.9%</td></tr>
+            </table>
+            
+            <h3>Investment Ask by Funder</h3>
+            <table class="table">
+                <tr><th>Funder</th><th>Focus Area</th><th>Amount</th><th>Use of Funds</th></tr>
+                <tr><td>Rabo Foundation</td><td>Inclusive Agribusiness</td><td>$2.5M</td><td>Farmer onboarding, IoT sensors, training</td></tr>
+                <tr><td>Mastercard Foundation</td><td>Youth Employment</td><td>$3.0M</td><td>Last-mile logistics, youth recruitment</td></tr>
+                <tr><td>AGRA</td><td>Productivity</td><td>$2.8M</td><td>Input financing, extension services</td></tr>
+                <tr><td>IFAD</td><td>Rural Development</td><td>$3.2M</td><td>Infrastructure, water systems</td></tr>
+                <tr><td>Gates Foundation</td><td>Nutrition</td><td>$4.0M</td><td>Kitchen gardens, nutrition programs</td></tr>
+                <tr><td>AfDB</td><td>Infrastructure</td><td>$5.0M</td><td>Charging stations, warehousing</td></tr>
+            </table>
+            
+            <h3>Use of Funds (Consolidated)</h3>
+            <p>40% Technology Development · 30% Sales & Marketing · 20% Working Capital · 10% Strategic Acquisitions</p>
+            
+            <h3>Valuation Matrix</h3>
+            <table class="table">
+                <tr><th>Scenario</th><th>Year 1</th><th>Year 3</th><th>Year 5</th><th>Multiple</th></tr>
+                <tr><td>Conservative (15% CAGR)</td><td>$14.2M</td><td>$21.6M</td><td>$24.8M</td><td>4.8x</td></tr>
+                <tr><td>Base Case (38% CAGR)</td><td>$14.2M</td><td>$37.5M</td><td>$51.7M</td><td>6.2x</td></tr>
+                <tr><td>Optimistic (55% CAGR)</td><td>$14.2M</td><td>$52.9M</td><td>$82.0M</td><td>8.4x</td></tr>
+            </table>
+            
+            <h3>Strategic Partners</h3>
+            <p>Bidco Africa (off-take agreement), Equity Bank (escrow services), SGS (quality certification), KEBS (regulatory compliance), and 12 additional institutional partners across East Africa.</p>
+            
+            <div style="display: flex; gap: 40px; margin: 40px 0; justify-content: center;">
+                <div class="signature-area" style="width: 180px;" onclick="initSignature(this)">CTO Approval</div>
+                <div class="stamp-area" onclick="uploadStamp(this)">CORPORATE SEAL</div>
+            </div>
+            
+            <p style="font-size: 8px; color: #888; text-align: center;">This concept note is confidential and intended solely for potential investors. Unauthorized distribution prohibited.</p>
+        </div>
+    </div>
+    
+    <script>
+        function uploadImage(element) {
+            const input = document.createElement('input');
+            input.type = 'file';
+            input.accept = 'image/*';
+            input.onchange = function(e) {
+                const file = e.target.files[0];
+                const reader = new FileReader();
+                reader.onload = function(ev) {
+                    element.innerHTML = `<img src="${ev.target.result}" style="width:100%;height:100%;object-fit:cover;">`;
+                };
+                reader.readAsDataURL(file);
+            };
+            input.click();
+        }
+        
+        function uploadStamp(element) {
+            uploadImage(element);
+        }
+        
+        function initSignature(element) {
+            const canvas = document.createElement('canvas');
+            canvas.width = element.offsetWidth;
+            canvas.height = element.offsetHeight;
+            element.innerHTML = '';
+            element.appendChild(canvas);
+            
+            const ctx = canvas.getContext('2d');
+            ctx.strokeStyle = '#D4AF37';
+            ctx.lineWidth = 2;
+            
+            let drawing = false;
+            
+            canvas.addEventListener('mousedown', () => drawing = true);
+            canvas.addEventListener('mouseup', () => drawing = false);
+            canvas.addEventListener('mousemove', (e) => {
+                if (!drawing) return;
+                const rect = canvas.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                ctx.lineTo(x, y);
+                ctx.stroke();
+                ctx.beginPath();
+                ctx.moveTo(x, y);
+            });
+        }
+    </script>
+</body>
+</html>

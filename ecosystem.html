@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>DreamTeQ Ecosystem</title>
+    <style>
+        body {
+            background: #050B14;
+            color: white;
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+        h1 { color: #D4AF37; font-size: 2.5em; }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .card {
+            background: #1a1f2f;
+            border: 1px solid #D4AF37;
+            border-radius: 15px;
+            padding: 20px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(212,175,55,0.2);
+        }
+        .card h3 { color: #D4AF37; margin-bottom: 10px; }
+        .card p { color: #888; font-size: 0.8em; }
+    </style>
+</head>
+<body>
+    <h1>🚀 DreamTeQ Ecosystem</h1>
+    <p>Your local server is running on port 8000</p>
+    <p>Click any card to open that dashboard:</p>
+    
+    <div class="grid">
+        <div class="card" onclick="window.open('/index.html')">
+            <h3>🏠 Home</h3>
+            <p>index.html</p>
+        </div>
+        <div class="card" onclick="window.open('/urban.html')">
+            <h3>🌿 Urban Edge</h3>
+            <p>urban.html</p>
+        </div>
+        <div class="card" onclick="window.open('/digital.html')">
+            <h3>⚡ Digital Den</h3>
+            <p>digital.html</p>
+        </div>
+        <div class="card" onclick="window.open('/altovex_master_control.html')">
+            <h3>🚛 Altovex Master</h3>
+            <p>altovex_master_control.html</p>
+        </div>
+        <div class="card" onclick="window.open('/dreamteq.html')">
+            <h3>🌾 DreamTeQ</h3>
+            <p>dreamteq.html</p>
+        </div>
+        <div class="card" onclick="window.open('/gallery.html')">
+            <h3>🎨 Gallery</h3>
+            <p>gallery.html</p>
+        </div>
+        <div class="card" onclick="window.open('/altovex.html')">
+            <h3>🚛 Altovex Basic</h3>
+            <p>altovex.html</p>
+        </div>
+        <div class="card" onclick="window.open('/DreamTeQ_Farmer_Erp.html')">
+            <h3>🌾 Farmer ERP</h3>
+            <p>DreamTeQ_Farmer_Erp.html</p>
+        </div>
+    </div>
+    
+    <div style="margin-top: 50px; color: #666;">
+        <p>Server: Python HTTP on port 8000</p>
+        <p>Total files: 8 HTML documents</p>
+    </div>
+</body>
+</html>
